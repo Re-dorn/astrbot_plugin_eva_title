@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EVA Render Runtime</title>
+  <style>
+    @font-face {
+      font-family: notdef;
+      src: url("./NotDefault.woff2");
+    }
+
+    @font-face {
+      font-family: baseSplit;
+      src: url("./base-split.woff");
+    }
+
+    @font-face {
+      font-family: "SourceHanSerifCN-Heavy";
+      src: url("./SourceHanSerifSC-Heavy.otf");
+      font-weight: 900;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #111;
+    }
+
+    .canvas-box {
+      position: fixed;
+      inset: 0;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <script src="./layouts.js"></script>
+  <script src="./make.js"></script>
+  <script src="./runtime.js"></script>
+</body>
+</html>

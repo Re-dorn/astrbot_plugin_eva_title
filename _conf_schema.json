@@ -1,0 +1,17 @@
+{
+  "request_timeout_sec": {
+    "type": "int",
+    "description": "单次浏览器渲染超时秒数",
+    "slider": {
+      "min": 3,
+      "max": 60,
+      "step": 1
+    },
+    "default": 15
+  },
+  "browser_executable_path": {
+    "type": "string",
+    "description": "浏览器可执行文件路径(可选)",
+    "hint": "例如: /usr/bin/chromium"
+  }
+}
