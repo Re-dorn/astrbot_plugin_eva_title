@@ -38,7 +38,12 @@ BODY = "#f3ede6"
 MUTED = "#d8c9bc"
 SUBTLE = "#b89f90"
 PREVIEW_BG = "#2b1b1e"
-FONT_PATH = Path(__file__).resolve().parent / "browser_assets" / "SourceHanSerifSC-Heavy.otf"
+LOCAL_FONT_PATH = Path(__file__).resolve().parent / "browser_assets" / "SourceHanSerifSC-Heavy.otf"
+SYSTEM_FONT_CANDIDATES = (
+    Path("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc"),
+    Path("/usr/share/fonts/opentype/noto/NotoSerifCJK-Black.ttc"),
+    Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"),
+)
 RESAMPLING_LANCZOS = getattr(getattr(Image, "Resampling", Image), "LANCZOS")
 
 INTRO_LINES = (
@@ -67,8 +72,9 @@ class HelpPosterEntry:
 
 
 def _load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
-    if FONT_PATH.exists():
-        return ImageFont.truetype(str(FONT_PATH), size=size)
+    for path in (LOCAL_FONT_PATH, *SYSTEM_FONT_CANDIDATES):
+        if path.exists():
+            return ImageFont.truetype(str(path), size=size)
     return ImageFont.load_default()
 
 

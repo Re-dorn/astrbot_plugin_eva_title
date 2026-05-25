@@ -1,0 +1,7 @@
+tests/ export-ignore
+scripts/ export-ignore
+docs/ export-ignore
+*.pyc export-ignore
+__pycache__/ export-ignore
+debug-*.png export-ignore
+.debug-*.png export-ignore

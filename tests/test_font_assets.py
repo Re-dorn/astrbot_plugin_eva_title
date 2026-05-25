@@ -9,8 +9,8 @@ class FontAssetTests(unittest.TestCase):
         )
         render_html = (assets_dir / "render.html").read_text(encoding="utf-8")
 
-        self.assertTrue((assets_dir / "SourceHanSerifSC-Heavy.otf").exists())
-        self.assertIn("./SourceHanSerifSC-Heavy.otf", render_html)
+        self.assertTrue((assets_dir / "SourceHanSerifSC-Heavy.woff2").exists())
+        self.assertIn("./SourceHanSerifSC-Heavy.woff2", render_html)
         self.assertNotIn("./NotoSerifCJK-Bold.ttc", render_html)
 
 

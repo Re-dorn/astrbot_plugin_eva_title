@@ -72,7 +72,12 @@ python3 -m unittest discover -s tests -v
 ## 上游来源
 
 浏览器渲染资源已整理进当前仓库的 `eva_title/browser_assets/`。
+其中 Source Han Serif 字体以 WOFF2 格式随插件分发，用于控制插件市场安装包体积。
 
 来源与本地适配说明见：
 
 - [docs/upstream-reference.md](docs/upstream-reference.md)
+
+## 许可
+
+本仓库代码以 `MIT` 许可发布。上游浏览器渲染资源来自 `itorr/eva-title`，字体许可见 `eva_title/browser_assets/SourceHanSerif-LICENSE.txt`。

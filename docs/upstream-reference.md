@@ -23,10 +23,11 @@ The plugin keeps the browser rendering assets it needs under `eva_title/browser_
 - `eva-matisse-classic-moji-list.js`
 - `base-split.woff`
 - `NotDefault.woff2`
-- `SourceHanSerifSC-Heavy.otf`
+- `SourceHanSerifSC-Heavy.woff2`
 - `SourceHanSerif-LICENSE.txt`
 
 These files are intentionally stored inside this repository so the AstrBot plugin can run without depending on a separate local reference checkout.
+The Source Han Serif font is stored as WOFF2 to keep the GitHub source archive within AstrBot plugin market size limits while preserving browser-rendered glyph coverage.
 
 ## Local Adaptation Layer
 

@@ -1,6 +1,6 @@
 name: astrbot_plugin_eva_title
 display_name: EVA 标题生成器
 desc: 基于原版浏览器渲染的 EVA 标题图 AstrBot 插件
-author: local
-version: v1.0.0
-repo: local
+author: Re-dorn
+version: v1.0.1
+repo: https://github.com/Re-dorn/astrbot_plugin_eva_title
